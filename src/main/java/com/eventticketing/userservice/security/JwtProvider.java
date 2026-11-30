@@ -56,7 +56,6 @@ public class JwtProvider {
         return parseClaims(token).getSubject();
     }
 
-
     public boolean validationToken(String token){
         try {
             parseClaims(token);
